@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IsheAnesu - Frontend Developer Portfolio">
+    <meta name="theme-color" content="#29F619">
+    <title>IsheAnesu - Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <a href="#home" class="logo"><span>Ishe</span>Anesu</a>
+        
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="nav-link active">Portfolio</a>
+            <a href="services.html" class="nav-link">Services</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <a href="#contact" class="contact-btn">Contact Me</a>
+        
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Hi There!</h1>
+            <h2>I'm <span>IsheAnesu</span><br>a Frontend Developer</h2>
+            <p>I'm a passionate frontend developer based in Harare, Zimbabwe. Specialized in creating beautiful, responsive websites with HTML, CSS, and JavaScript.</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary">Hire Me</button>
+                <button class="btn btn-secondary">View My Work</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="pic1.jpg" alt="IsheAnesu Profile">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-image">
+            <img src="pic2.jpeg" alt="About IsheAnesu">
+        </div>
+        <div class="about-content">
+            <h2>About <span>Me</span></h2>
+            <h3>Frontend <span>Developer</span></h3>
+            <p>I'm a passionate software freelancer with skills in HTML, CSS, and JavaScript. I'm also familiar with various design tools. A reliable team player with a personable nature and positive communication style.</p>
+            <button class="btn btn-download"><i class="fa fa-download"></i> Download CV</button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2>My Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-paint-brush"></i>
+                <h3>Web Design</h3>
+                <p>Creating beautiful and responsive websites that attract and retain customers</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-code"></i>
+                <h3>Web Development</h3>
+                <p>Building functional and efficient websites with modern web technologies</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-search"></i>
+                <h3>UI/UX Design</h3>
+                <p>Designing intuitive user interfaces with excellent user experience</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-bullhorn"></i>
+                <h3>Digital Marketing</h3>
+                <p>Promoting your digital presence across various online platforms</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education" id="education">
+        <h2>Education</h2>
+        <div class="timeline">
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h3>Primary Level Education</h3>
+                    <p class="timeline-year">2013 - 2016</p>
+                    <p>Completed primary level education at Chishawasha Primary School and obtained fair passes in English language, Mathematics, General Knowledge and Shona Language</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <h3>Secondary Level</h3>
+                    <p class="timeline-year">2017 - 2020</p>
+                    <p>Completed Ordinary Level education at Visitation Makumbi High School and obtained 9 subject passes with good grades</p>
+                </div>
+            </div>
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <h3>Advanced Level</h3>
+                    <p class="timeline-year">2021 - 2022</p>
+                    <p>Joined Marondera High School for Advanced Level education in History, Family and Religious Studies and Shona Language. Obtaining passes in all subjects</p>
+                </div>
+            </div>
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <h3>Tertiary Level</h3>
+                    <p class="timeline-year">2023 - November 2026</p>
+                    <p>Studying Bachelor of Science Honors in Retail and Operations Management at Chinhoyi University of Technology</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact <span>Me</span></h2>
+        <form class="contact-form" id="contactForm">
+            <div class="form-group">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+            </div>
+            <div class="form-group">
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="text" placeholder="Subject" required>
+            </div>
+            <textarea placeholder="Your Message" rows="6" required></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class='bx bxl-facebook-circle'></i></a>
+            <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+            <a href="#" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+            <a href="#" aria-label="Instagram"><i class='bx bxl-instagram-alt'></i></a>
+        </div>
+
+        <ul class="footer-links">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">About Me</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+        </ul>
+
+        <p class="copyright">&copy; 2024 IsheAnesu | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
